@@ -2,7 +2,7 @@
 <img src="https://media.licdn.com/dms/image/v2/D5616AQEKd_cYpdSCdQ/profile-displaybackgroundimage-shrink_350_1400/B56ZYGcjUqHQAY-/0/1743864871376?e=1757548800&v=beta&t=zkVPobQlG2wRndmKsZDY2tI383-dpVPog9DaYiJHGdc">
 
 <h1 align="center">Hi 👋, I'm Taslima Akter</h1>
-<h3 align="center">A passionate frontend developer from Bangladesh</h3>
+<h3 align="center">Full Stack Web Developer | Web & App Developer | WordPress & WooCommerce Expert from Bangladesh</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=webdeveloper-taslima&label=Profile%20views&color=0e75b6&style=flat" alt="webdeveloper-taslima" /> </p>
 
