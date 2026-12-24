@@ -1,5 +1,5 @@
 
-<img src="https://media.licdn.com/dms/image/v2/D5616AQEKd_cYpdSCdQ/profile-displaybackgroundimage-shrink_350_1400/B56ZYGcjUqHQAY-/0/1743864871376?e=1757548800&v=beta&t=zkVPobQlG2wRndmKsZDY2tI383-dpVPog9DaYiJHGdc" width="100%" alt="Taslima Akter - LinkedIn Banner" />
+<img src="[https://media.licdn.com/dms/image/v2/D5616AQEKd_cYpdSCdQ/profile-displaybackgroundimage-shrink_350_1400/B56ZYGcjUqHQAY-/0/1743864871376?e=1757548800&v=beta&t=zkVPobQlG2wRndmKsZDY2tI383-dpVPog9DaYiJHGdc](https://i.postimg.cc/vZPs5HKh/linkedin-cover.png)" width="100%" alt="Taslima Akter - LinkedIn Banner" />
 
 <h1 align="center">Hi 👋, I'm Taslima Akter</h1>
 
