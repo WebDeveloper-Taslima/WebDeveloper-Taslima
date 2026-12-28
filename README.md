@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./taslima_linkedin_cover_updated_title.png" width="100%" alt="Taslima Akter - Full Stack Developer"/>
+  <img src="./taslima_github_profile_banner_1280x480.png" width="100%" alt="Taslima Akter - Full Stack Developer"/>
 </div>
 <h1 align="center">Hi 👋, I'm Taslima Akter</h1>
 
