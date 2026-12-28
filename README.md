@@ -1,8 +1,7 @@
+
 <div align="center">
   <img src="./taslima_github_profile_banner_1280x640.png" width="100%" alt="Taslima Akter - Full Stack Developer"/>
 </div>
-<img src="./taslima_github_profile_banner_1280x640.png" width="100%" alt="Taslima Akter - Full Stack Developer" />
-
 <h1 align="center">Hi 👋, I'm Taslima Akter</h1>
 
 <h3 align="center">
